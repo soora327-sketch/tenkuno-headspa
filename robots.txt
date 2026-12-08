@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://soora327-sketch.github.io/tenkuno-headspa/sitemap.xml
